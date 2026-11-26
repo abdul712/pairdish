@@ -64,6 +64,36 @@ import BaseLayout from '../components/layouts/BaseLayout.astro';
     </div>
   </section>
 
+  <!-- Founder Section -->
+  <section id="abdul-rahim" class="py-16 bg-white">
+    <div class="container">
+      <div class="max-w-4xl mx-auto">
+        <div class="grid md:grid-cols-[auto_1fr] gap-8 items-start rounded-2xl bg-[var(--color-cream)] p-8">
+          <div class="w-20 h-20 rounded-full bg-gradient-to-br from-[var(--color-wine)] to-[var(--color-wine-deep)] flex items-center justify-center shrink-0 shadow-[var(--shadow-glow-wine)]">
+            <span class="font-display text-3xl font-semibold text-white">AR</span>
+          </div>
+          <div>
+            <span class="badge badge-wine mb-4">Meet the Founder</span>
+            <h2 class="text-display text-3xl font-semibold text-[var(--text-primary)] mb-1">
+              Abdul Rahim
+            </h2>
+            <p class="text-sm font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-4">Founder &amp; Editor, PairDish</p>
+            <p class="text-[var(--text-secondary)] mb-4">
+              Abdul Rahim is the founder and editor of PairDish. He is an AI Systems Architect &amp; Builder
+              with 20+ years building software systems, with pre-AI roots in Excel macros, Power Query and
+              Power Automate. He researches PairDish guides from official sources and builds the site's
+              meal pairing guides and kitchen tools.
+            </p>
+            <p class="text-[var(--text-secondary)]">
+              <a href="/editorial-policy" class="font-medium text-[var(--color-wine)] underline">Read our editorial policy</a>
+              to see how PairDish content is researched and reviewed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Mission Section -->
   <section class="py-16 bg-[var(--color-cream)]">
     <div class="container">
@@ -218,4 +248,18 @@ import BaseLayout from '../components/layouts/BaseLayout.astro';
       </a>
     </div>
   </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://pairdish.com/about#abdul-rahim",
+    name: "Abdul Rahim",
+    jobTitle: "Founder & Editor, PairDish",
+    url: "https://pairdish.com/about#abdul-rahim",
+    worksFor: {
+      "@type": "Organization",
+      name: "PairDish",
+      url: "https://pairdish.com"
+    }
+  })} />
 </BaseLayout>

@@ -1,0 +1,95 @@
+---
+/**
+ * PairDish.com - Editorial Policy
+ *
+ * How PairDish guides and tools are researched, reviewed, and kept accurate.
+ */
+
+import BaseLayout from '../components/layouts/BaseLayout.astro';
+
+const lastUpdated = "November 26, 2026";
+---
+
+<BaseLayout
+  title="Editorial Policy"
+  description="PairDish Editorial Policy - How our meal pairing guides and kitchen tools are researched from official sources, reviewed by the editor, and corrected."
+>
+  <!-- Hero Section -->
+  <section class="relative py-12 md:py-16 overflow-hidden bg-[var(--color-cream)]">
+    <div class="container">
+      <div class="max-w-3xl">
+        <span class="badge badge-wine mb-4">Editorial Policy</span>
+        <h1 class="text-display text-4xl md:text-5xl font-semibold text-[var(--text-primary)] mb-4">
+          Editorial Policy
+        </h1>
+        <p class="text-[var(--text-secondary)]">
+          Last updated: {lastUpdated}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <section class="py-12 bg-white">
+    <div class="container">
+      <div class="max-w-3xl mx-auto prose prose-lg">
+
+        <div class="bg-[var(--color-cream)] rounded-xl p-6 mb-8">
+          <p class="text-[var(--text-secondary)] m-0">
+            <strong class="text-[var(--text-primary)]">Summary:</strong> PairDish publishes meal pairing
+            guides and free kitchen tools. Every guide is researched from official sources, reviewed by
+            the editor before publication, and corrected when readers point out an error.
+          </p>
+        </div>
+
+        <h2 class="text-display text-2xl font-semibold text-[var(--text-primary)]">What PairDish publishes</h2>
+        <p class="text-[var(--text-secondary)]">
+          PairDish publishes "what to serve with" meal pairing guides, food and meal-planning guides,
+          and free kitchen tools and calculators — including nutrition, macro, meal-prep, and grocery
+          planning calculators. The goal is practical help for home cooks: what goes with a dish, how
+          to plan the meal around it, and how to size it.
+        </p>
+
+        <h2 class="text-display text-2xl font-semibold text-[var(--text-primary)]">How guides are researched</h2>
+        <p class="text-[var(--text-secondary)]">
+          Each guide is researched from official sources and built on food science research and culinary
+          traditions. Where a claim rests on an outside source, the guide lists it at the end under
+          "Sources &amp; further reading" so readers can check it themselves. Pairing recommendations
+          are about flavor combinations and meal planning — they are not medical or nutrition advice.
+        </p>
+
+        <h2 class="text-display text-2xl font-semibold text-[var(--text-primary)]">Review and updates</h2>
+        <p class="text-[var(--text-secondary)]">
+          Every guide is reviewed by the editor before publication. Each guide shows the date it was
+          last updated, and guides are revised when sources change or better information becomes
+          available. If you spot an error in a guide or a tool, please tell us through the
+          <a href="/contact" class="text-[var(--color-wine)] underline">contact page</a> and we will
+          correct it.
+        </p>
+
+        <h2 class="text-display text-2xl font-semibold text-[var(--text-primary)]">Tools and estimates</h2>
+        <p class="text-[var(--text-secondary)]">
+          PairDish calculators are designed for home cooking estimates, meal planning, and recipe
+          comparison. Results depend on the ingredients and measurements entered, so treat them as
+          estimates. They are not a substitute for medical nutrition advice, allergy guidance, or a
+          personalized diet plan from a qualified professional. See our
+          <a href="/disclaimer" class="text-[var(--color-wine)] underline">Nutrition Disclaimer</a>.
+        </p>
+
+        <h2 class="text-display text-2xl font-semibold text-[var(--text-primary)]">Advertising</h2>
+        <p class="text-[var(--text-secondary)]">
+          PairDish shows advertising to keep the tools free. Advertising does not influence what our
+          guides recommend, and guides are not written to promote any product or advertiser.
+        </p>
+
+        <h2 class="text-display text-2xl font-semibold text-[var(--text-primary)]">Who writes PairDish</h2>
+        <p class="text-[var(--text-secondary)]">
+          PairDish is written and edited by its founder, <a href="/about#abdul-rahim" class="text-[var(--color-wine)] underline">Abdul Rahim</a>,
+          an AI Systems Architect &amp; Builder with 20+ years building software systems. Read more on
+          the <a href="/about" class="text-[var(--color-wine)] underline">About page</a>.
+        </p>
+
+      </div>
+    </div>
+  </section>
+</BaseLayout>

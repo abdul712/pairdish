@@ -57,6 +57,10 @@ const articleImageUrl = new URL(article.image, siteUrl).href;
             <span class="rounded-full bg-white px-4 py-2 shadow-[var(--shadow-soft)]">{article.readingTime}</span>
             <span class="rounded-full bg-white px-4 py-2 shadow-[var(--shadow-soft)]">{article.category}</span>
           </div>
+          <p class="mb-8 text-sm text-[var(--text-muted)]">
+            By <a href="/about#abdul-rahim" class="font-medium text-[var(--color-wine)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-2 hover:decoration-[var(--color-wine)]">Abdul Rahim</a>
+            <span> — Founder &amp; Editor, PairDish</span>
+          </p>
           <div class="flex flex-wrap gap-4">
             <a href={article.primaryTool.href} class="btn btn-primary px-6 py-3">
               {article.primaryTool.label}
@@ -224,6 +228,22 @@ const articleImageUrl = new URL(article.image, siteUrl).href;
             </div>
           )}
         </section>
+
+        <section class="mt-14 rounded-[2rem] border border-[var(--color-cream-dark)] bg-[var(--color-cream-soft)] p-8 shadow-[var(--shadow-soft)]">
+          <span class="badge badge-wine mb-4">About the author</span>
+          <h2 class="text-display mb-1 text-3xl text-[var(--text-primary)]">Abdul Rahim</h2>
+          <p class="text-sm font-semibold uppercase tracking-wider text-[var(--text-muted)]">Founder &amp; Editor, PairDish</p>
+          <p class="mt-4 text-lg leading-8 text-[var(--text-secondary)]">
+            Abdul Rahim is the founder and editor of PairDish. He is an AI Systems Architect &amp; Builder
+            with 20+ years building software systems, with pre-AI roots in Excel macros, Power Query and
+            Power Automate. He researches PairDish guides from official sources and builds the site's
+            meal pairing guides and kitchen tools.
+          </p>
+          <p class="mt-5 flex flex-wrap gap-6">
+            <a href="/about#abdul-rahim" class="font-medium text-[var(--color-wine)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-2 hover:decoration-[var(--color-wine)]">More about Abdul Rahim</a>
+            <a href="/editorial-policy" class="font-medium text-[var(--color-wine)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-2 hover:decoration-[var(--color-wine)]">Our editorial policy</a>
+          </p>
+        </section>
       </article>
 
       <aside class="lg:sticky lg:top-28 lg:self-start">
@@ -262,8 +282,11 @@ const articleImageUrl = new URL(article.image, siteUrl).href;
     datePublished: article.datePublished,
     dateModified: article.dateModified,
     author: {
-      '@type': 'Organization',
-      name: 'PairDish'
+      '@type': 'Person',
+      '@id': 'https://pairdish.com/about#abdul-rahim',
+      name: 'Abdul Rahim',
+      url: 'https://pairdish.com/about#abdul-rahim',
+      jobTitle: 'Founder & Editor, PairDish'
     },
     publisher: {
       '@type': 'Organization',
