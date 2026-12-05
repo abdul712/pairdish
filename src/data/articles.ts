@@ -840,6 +840,7 @@ import pestoChicken from './articles/what-to-serve-with-pesto-chicken.json';
 import chili from './articles/what-to-serve-with-chili.json';
 import macAndCheese from './articles/what-to-serve-with-mac-and-cheese.json';
 import salmon from './articles/what-to-serve-with-salmon.json';
+import stuffedBellPeppers from './articles/what-to-serve-with-stuffed-bell-peppers.json';
 
 const pairingGuides: Article[] = [
   roastedPotatoes as unknown as Article,
@@ -847,7 +848,8 @@ const pairingGuides: Article[] = [
   pestoChicken as unknown as Article,
   chili as unknown as Article,
   macAndCheese as unknown as Article,
-  salmon as unknown as Article
+  salmon as unknown as Article,
+  stuffedBellPeppers as unknown as Article
 ];
 
 export const articles: Article[] = [...coreArticles, ...pairingGuides];
