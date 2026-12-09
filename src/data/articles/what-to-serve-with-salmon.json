@@ -73,19 +73,151 @@
       "body": [
         "These are the sides that work with salmon. Each one earns its place by doing a job the fish can't do itself — bringing acid, contrast, savoury depth or starch. The method section below refines these by how the salmon is cooked."
       ],
-      "bullets": [
-        "Lemon-dressed asparagus: the classic — bright, green and acidic against rich, oily fish.",
-        "Cucumber-dill salad: cool, fresh and herbal — the lightest sharp side on the list.",
-        "Arugula with lemon vinaigrette: peppery green with a citrus edge that cuts the fat.",
-        "Roasted broccoli: earthy, caramelised contrast to a rich fillet.",
-        "Crispy smashed potatoes: crisp-edged starch with a soft centre — the crowd-pleaser.",
-        "Shaved fennel-orange salad: bright, anise-sweet crunch — the baked-salmon match.",
-        "Roasted mushrooms: deep, earthy savouriness that stands up to the fish without repeating it.",
-        "Garlic butter green beans: buttery, garlicky warmth — the pan-seared match.",
-        "Miso-glazed eggplant: savoury-sweet depth for teriyaki salmon.",
-        "Lemon herb rice: the gentle starch — bright enough for baked salmon, plain enough for any method.",
-        "Roasted baby potatoes: crisp, salty and simple — the grilled-salmon starch.",
-        "Quinoa pilaf: light, nutty grain that keeps the plate from feeling heavy."
+      "items": [
+        {
+          "name": "Lemon-dressed asparagus",
+          "text": "The classic — bright, green and acidic against rich, oily fish.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Asparagus_with_lemon_egg_sauce_%283056940872%29.jpg",
+          "imageAlt": "Asparagus with lemon egg sauce.",
+          "credit": {
+            "author": "Karen and Brad Emerson",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asparagus_with_lemon_egg_sauce_(3056940872).jpg"
+          }
+        },
+        {
+          "name": "Cucumber-dill salad",
+          "text": "Cool, fresh and herbal — the lightest sharp side on the list.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cucumber_salad_green_onions_dill.jpg/960px-Cucumber_salad_green_onions_dill.jpg",
+          "imageAlt": "Cucumber salad with green onions and dill.",
+          "credit": {
+            "author": "Prostologin 1",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cucumber_salad_green_onions_dill.jpg"
+          }
+        },
+        {
+          "name": "Arugula with lemon vinaigrette",
+          "text": "Peppery green with a citrus edge that cuts the fat.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_11.jpg/960px-Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_11.jpg",
+          "imageAlt": "An arugula salad with lemon, olive oil and parmesan.",
+          "credit": {
+            "author": "Missvain",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_11.jpg"
+          }
+        },
+        {
+          "name": "Roasted broccoli",
+          "text": "Earthy, caramelised contrast to a rich fillet.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Liat_Portal_for_Foodie_Disorder_-_Roasted_broccoli_cauliflower_and_onions.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Roasted_broccoli_cauliflower_and_onions.jpg",
+          "imageAlt": "Roasted broccoli, cauliflower and onions.",
+          "credit": {
+            "author": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_broccoli_cauliflower_and_onions.jpg"
+          }
+        },
+        {
+          "name": "Crispy smashed potatoes",
+          "text": "Crisp-edged starch with a soft centre — the crowd-pleaser.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Venison_Tenderloin_%2815227409%29.jpg/960px-Venison_Tenderloin_%2815227409%29.jpg",
+          "imageAlt": "A plate of venison tenderloin with garlic smashed potatoes.",
+          "credit": {
+            "author": "Charles Haynes",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venison_Tenderloin_(15227409).jpg"
+          }
+        },
+        {
+          "name": "Shaved fennel-orange salad",
+          "text": "Bright, anise-sweet crunch — the baked-salmon match.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fennel_and_orange_salad.jpg/960px-Fennel_and_orange_salad.jpg",
+          "imageAlt": "A fennel and orange salad.",
+          "credit": {
+            "author": "Jonathan",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennel_and_orange_salad.jpg"
+          }
+        },
+        {
+          "name": "Roasted mushrooms",
+          "text": "Deep, earthy savouriness that stands up to the fish without repeating it.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vg_Garlic_Mushrooms_on_toashed_sourdough_-_T_%40_The_Dials_2024-02-26.jpg/960px-Vg_Garlic_Mushrooms_on_toashed_sourdough_-_T_%40_The_Dials_2024-02-26.jpg",
+          "imageAlt": "Garlic mushrooms on toasted sourdough.",
+          "credit": {
+            "author": "Andy Li",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vg_Garlic_Mushrooms_on_toashed_sourdough_-_T_@_The_Dials_2024-02-26.jpg"
+          }
+        },
+        {
+          "name": "Garlic butter green beans",
+          "text": "Buttery, garlicky warmth — the pan-seared match.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Prinzessbohnen_Butter_Schweinsbach.jpg/960px-Prinzessbohnen_Butter_Schweinsbach.jpg",
+          "imageAlt": "Baby green beans with butter.",
+          "credit": {
+            "author": "Benreis",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prinzessbohnen_Butter_Schweinsbach.jpg"
+          }
+        },
+        {
+          "name": "Miso-glazed eggplant",
+          "text": "Savoury-sweet depth for teriyaki salmon.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grilled_eggplant_appetizer.jpg/960px-Grilled_eggplant_appetizer.jpg",
+          "imageAlt": "Grilled eggplant with miso.",
+          "credit": {
+            "author": "Rick Audet from San Francisco, USA",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_eggplant_appetizer.jpg"
+          }
+        },
+        {
+          "name": "Lemon herb rice",
+          "text": "The gentle starch — bright enough for baked salmon, plain enough for any method.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/960px-Lemon_Rice_in_Kerala.jpg",
+          "imageAlt": "Lemon rice.",
+          "credit": {
+            "author": "Ganesh Gore",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg"
+          }
+        },
+        {
+          "name": "Roasted baby potatoes",
+          "text": "Crisp, salty and simple — the grilled-salmon starch.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Roasted_potatoes_with_dressing_-_Picton%2C_New_Zealand.jpg/960px-Roasted_potatoes_with_dressing_-_Picton%2C_New_Zealand.jpg",
+          "imageAlt": "Roasted potatoes with dressing.",
+          "credit": {
+            "author": "Daderot",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roasted_potatoes_with_dressing_-_Picton,_New_Zealand.jpg"
+          }
+        },
+        {
+          "name": "Quinoa pilaf",
+          "text": "Light, nutty grain that keeps the plate from feeling heavy.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Chickpea_quinoa_pilaf_%2841367978140%29.jpg/960px-Chickpea_quinoa_pilaf_%2841367978140%29.jpg",
+          "imageAlt": "Chickpea quinoa pilaf.",
+          "credit": {
+            "author": "Joey Doll",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chickpea_quinoa_pilaf_(41367978140).jpg"
+          }
+        }
       ]
     },
     {

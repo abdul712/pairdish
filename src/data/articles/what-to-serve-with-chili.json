@@ -75,20 +75,163 @@
       "body": [
         "These are the sides that work with chili. Each one earns its place by doing a job the chili can't do itself — bringing acid, freshness, crunch or starch to a hot, rich, one-pot main. Pick one starch, one cold side and the toppings bar for a weeknight bowl."
       ],
-      "bullets": [
-        "Classic coleslaw: cold, sharp crunch — the acid every chili plate needs.",
-        "Pickled jalapeños: heat plus acid — the Texas-table sharp side.",
-        "Lime-cilantro slaw: bright, citrusy slaw — the best match for white chicken chili.",
-        "Sour cream: the cool, creamy rescue for a bowl that's too hot.",
-        "Shredded cheddar: the melting, salty top that turns chili into a full meal.",
-        "Diced avocado: cool, buttery richness for white chicken chili.",
-        "Smoky baked beans: a second smoky depth for beef chili.",
-        "Roasted sweet potatoes: sweet, soft contrast to the spice.",
-        "Charred corn: smoky-sweet kernels that echo the chili's own char.",
-        "Cornbread: the classic chili starch — crumbly, buttery, made for soaking.",
-        "Steamed rice: the crowd-stretcher — one pot goes further with rice.",
-        "Flour tortillas: warm, soft wraps for scooping and wrapping.",
-        "Baked potatoes: the plain, fluffy base that lets guests load chili on top."
+      "items": [
+        {
+          "name": "Classic coleslaw",
+          "text": "Cold, sharp crunch — the acid every chili plate needs.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bowl%27o%27Coleslaw_modified.jpg/960px-Bowl%27o%27Coleslaw_modified.jpg",
+          "imageAlt": "A bowl of coleslaw.",
+          "credit": {
+            "author": "Rainer Zenz",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg"
+          }
+        },
+        {
+          "name": "Pickled jalapeños",
+          "text": "Heat plus acid — the Texas-table sharp side.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sauces_%26_Peppers_%285200440251%29.jpg/960px-Sauces_%26_Peppers_%285200440251%29.jpg",
+          "imageAlt": "Jars of Mexican peppers and sauces on a supermarket shelf.",
+          "credit": {
+            "author": "Leslie Seaton from Seattle, WA, USA",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauces_%26_Peppers_(5200440251).jpg"
+          }
+        },
+        {
+          "name": "Lime-cilantro slaw",
+          "text": "Bright, citrusy slaw — the best match for white chicken chili.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/TangyCilantroLimeSlaw-0045.jpg/960px-TangyCilantroLimeSlaw-0045.jpg",
+          "imageAlt": "A bowl of tangy cilantro-lime slaw.",
+          "credit": {
+            "author": "DC Central Kitchen",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TangyCilantroLimeSlaw-0045.jpg"
+          }
+        },
+        {
+          "name": "Sour cream",
+          "text": "The cool, creamy rescue for a bowl that's too hot.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sour_Cream.jpg/960px-Sour_Cream.jpg",
+          "imageAlt": "A bowl of sour cream.",
+          "credit": {
+            "author": "jules",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sour_Cream.jpg"
+          }
+        },
+        {
+          "name": "Shredded cheddar",
+          "text": "The melting, salty top that turns chili into a full meal.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Grated_cheese_%28331496238%29.jpg/960px-Grated_cheese_%28331496238%29.jpg",
+          "imageAlt": "A pile of grated cheese.",
+          "credit": {
+            "author": "Mack Male from Edmonton, AB, Canada",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grated_cheese_(331496238).jpg"
+          }
+        },
+        {
+          "name": "Diced avocado",
+          "text": "Cool, buttery richness for white chicken chili.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ensalada_de_palta%2C_tomate_y_cebolla_en_un_bol.jpg/960px-Ensalada_de_palta%2C_tomate_y_cebolla_en_un_bol.jpg",
+          "imageAlt": "A bowl of diced avocado, tomato and onion salad.",
+          "credit": {
+            "author": "Horacio Cambeiro",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensalada_de_palta,_tomate_y_cebolla_en_un_bol.jpg"
+          }
+        },
+        {
+          "name": "Smoky baked beans",
+          "text": "A second smoky depth for beef chili.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Homemade_baked_beans.jpg/960px-Homemade_baked_beans.jpg",
+          "imageAlt": "A dish of homemade baked beans.",
+          "credit": {
+            "author": "Exilexi",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_baked_beans.jpg"
+          }
+        },
+        {
+          "name": "Roasted sweet potatoes",
+          "text": "Sweet, soft contrast to the spice.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Roasted_Sweet_Potato.jpg/960px-Roasted_Sweet_Potato.jpg",
+          "imageAlt": "A roasted sweet potato.",
+          "credit": {
+            "author": "Nizil Shah",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roasted_Sweet_Potato.jpg"
+          }
+        },
+        {
+          "name": "Charred corn",
+          "text": "Smoky-sweet kernels that echo the chili's own char.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Elote_asado_preparado.jpg/960px-Elote_asado_preparado.jpg",
+          "imageAlt": "Grilled elote with lime, salt and chile.",
+          "credit": {
+            "author": "Pequeño mar",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elote_asado_preparado.jpg"
+          }
+        },
+        {
+          "name": "Cornbread",
+          "text": "The classic chili starch — crumbly, buttery, made for soaking.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Piece_of_cornbread_on_plate.jpg/960px-Piece_of_cornbread_on_plate.jpg",
+          "imageAlt": "A piece of cornbread on a white plate.",
+          "credit": {
+            "author": "Douglas P Perkins (Douglaspperkins (talk))",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piece_of_cornbread_on_plate.jpg"
+          }
+        },
+        {
+          "name": "Steamed rice",
+          "text": "The crowd-stretcher — one pot goes further with rice.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Meshi_001.jpg/960px-Meshi_001.jpg",
+          "imageAlt": "A bowl of steamed white rice.",
+          "credit": {
+            "author": "Ocdp",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg"
+          }
+        },
+        {
+          "name": "Flour tortillas",
+          "text": "Warm, soft wraps for scooping and wrapping.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flour_Tortillas_001.jpg/960px-Flour_Tortillas_001.jpg",
+          "imageAlt": "A stack of flour tortillas.",
+          "credit": {
+            "author": "Ocdp",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flour_Tortillas_001.jpg"
+          }
+        },
+        {
+          "name": "Baked potatoes",
+          "text": "The plain, fluffy base that lets guests load chili on top.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Baked_potato_%28Clovis%2C_CA_June_2022%29.png",
+          "imageAlt": "A baked potato.",
+          "credit": {
+            "author": "NeoBatfreak",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_potato_(Clovis,_CA_June_2022).png"
+          }
+        }
       ]
     },
     {

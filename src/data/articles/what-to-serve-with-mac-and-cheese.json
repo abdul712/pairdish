@@ -73,19 +73,151 @@
       "body": [
         "These are the sides that work with mac and cheese. The first two groups cut the richness; the third turns the bowl into dinner with a protein; the fourth supplies the starch. Pick one acid side when the mac is the main, or one protein when the mac is the side."
       ],
-      "bullets": [
-        "Steamed broccoli: the classic — green, slightly bitter, and the florets catch the cheese sauce.",
-        "Roasted Brussels sprouts: caramelised edges and a bitter bite that cuts the cream.",
-        "Green salad with vinaigrette: the lightest side on the page — acidic dressing resets the palate between creamy bites.",
-        "Crispy fried onions: crunch and savoury sweetness on top of a soft bowl.",
-        "Garlic green beans: snappy, garlicky warmth — the vegetable with bite.",
-        "Apple-walnut salad: sweet-tart crunch that cuts the richness a different way.",
-        "BBQ pulled pork: turns the mac into the barbecue-joint main — smoky and hearty.",
-        "Grilled chicken: the lightest protein — keeps the mac as the star.",
-        "Meatballs in marinara: the Italian-American turn — saucy, savoury, filling.",
-        "Garlic bread: buttery crunch for scooping; the hungry-table extra.",
-        "Roasted potatoes: crisp-edged starch that holds its own next to the mac.",
-        "Dinner rolls: soft, warm bread for mopping up the cheese sauce."
+      "items": [
+        {
+          "name": "Steamed broccoli",
+          "text": "The classic — green, slightly bitter, and the florets catch the cheese sauce.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Liat_Portal_for_Foodie_Disorder_-_Steamed_Broccoli.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Steamed_Broccoli.jpg",
+          "imageAlt": "Freshly steamed broccoli florets on a white plate.",
+          "credit": {
+            "author": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Steamed_Broccoli.jpg"
+          }
+        },
+        {
+          "name": "Roasted Brussels sprouts",
+          "text": "Caramelised edges and a bitter bite that cuts the cream.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Roasted_Brussels_sprouts_%2849931073552%29.jpg/960px-Roasted_Brussels_sprouts_%2849931073552%29.jpg",
+          "imageAlt": "Roasted Brussels sprouts grilled over a campfire.",
+          "credit": {
+            "author": "spurekar",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roasted_Brussels_sprouts_(49931073552).jpg"
+          }
+        },
+        {
+          "name": "Green salad with vinaigrette",
+          "text": "The lightest side on the page — acidic dressing resets the palate between creamy bites.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Feta_Cheese_Greek_Salad.jpg/960px-Feta_Cheese_Greek_Salad.jpg",
+          "imageAlt": "A Greek salad with feta, olives, tomato and onion in vinaigrette.",
+          "credit": {
+            "author": "Myfri9694",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feta_Cheese_Greek_Salad.jpg"
+          }
+        },
+        {
+          "name": "Crispy fried onions",
+          "text": "Crunch and savoury sweetness on top of a soft bowl.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Onion_straws_from_the_5-8_Club%2C_July_2011.jpg/960px-Onion_straws_from_the_5-8_Club%2C_July_2011.jpg",
+          "imageAlt": "A basket of crispy onion straws.",
+          "credit": {
+            "author": "Kim",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_straws_from_the_5-8_Club,_July_2011.jpg"
+          }
+        },
+        {
+          "name": "Garlic green beans",
+          "text": "Snappy, garlicky warmth — the vegetable with bite.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Liat_Portal_for_Foodie_Disorder_-_Saut%C3%A9ed_Green_Beans_with_Onions.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Saut%C3%A9ed_Green_Beans_with_Onions.jpg",
+          "imageAlt": "A close view of sautéed green beans with onions.",
+          "credit": {
+            "author": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Saut%C3%A9ed_Green_Beans_with_Onions.jpg"
+          }
+        },
+        {
+          "name": "Apple-walnut salad",
+          "text": "Sweet-tart crunch that cuts the richness a different way.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Apple_Walnut_And_Celery_Salad_-_Hyatt_Hyderabad_Gachibowli_-_Hyderabad_2023-04-28_7794.jpg/960px-Apple_Walnut_And_Celery_Salad_-_Hyatt_Hyderabad_Gachibowli_-_Hyderabad_2023-04-28_7794.jpg",
+          "imageAlt": "An apple, walnut and celery salad.",
+          "credit": {
+            "author": "Biswarup Ganguly",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_Walnut_And_Celery_Salad_-_Hyatt_Hyderabad_Gachibowli_-_Hyderabad_2023-04-28_7794.jpg"
+          }
+        },
+        {
+          "name": "BBQ pulled pork",
+          "text": "Turns the mac into the barbecue-joint main — smoky and hearty.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pulled_pork_while_pulling.JPG/960px-Pulled_pork_while_pulling.JPG",
+          "imageAlt": "Barbecued pulled pork being pulled apart.",
+          "credit": {
+            "author": "Thogru",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pulled_pork_while_pulling.JPG"
+          }
+        },
+        {
+          "name": "Grilled chicken",
+          "text": "The lightest protein — keeps the mac as the star.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Grilled_Chicken_Breasts_%2828905381261%29.jpg/960px-Grilled_Chicken_Breasts_%2828905381261%29.jpg",
+          "imageAlt": "Grilled chicken breasts.",
+          "credit": {
+            "author": "Sharon Chen from Austin, United States",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Breasts_(28905381261).jpg"
+          }
+        },
+        {
+          "name": "Meatballs in marinara",
+          "text": "The Italian-American turn — saucy, savoury, filling.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Penne_and_turkey_meatballs_-_Jan_2022_-_Sarah_Stierch.jpg/960px-Penne_and_turkey_meatballs_-_Jan_2022_-_Sarah_Stierch.jpg",
+          "imageAlt": "Turkey meatballs with penne and tomato sauce.",
+          "credit": {
+            "author": "Missvain",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penne_and_turkey_meatballs_-_Jan_2022_-_Sarah_Stierch.jpg"
+          }
+        },
+        {
+          "name": "Garlic bread",
+          "text": "Buttery crunch for scooping; the hungry-table extra.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Garlic_bread_-_on_plate%2C_ready_to_eat.jpg/960px-Garlic_bread_-_on_plate%2C_ready_to_eat.jpg",
+          "imageAlt": "Garlic bread on a plate, ready to eat.",
+          "credit": {
+            "author": "Infrogmation of New Orleans",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garlic_bread_-_on_plate,_ready_to_eat.jpg"
+          }
+        },
+        {
+          "name": "Roasted potatoes",
+          "text": "Crisp-edged starch that holds its own next to the mac.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Roasted_potatoes%2C_carrots_and_sweet_potatoes%2C_home_cooking_in_Brisbane%2C_2020.jpg/960px-Roasted_potatoes%2C_carrots_and_sweet_potatoes%2C_home_cooking_in_Brisbane%2C_2020.jpg",
+          "imageAlt": "Roasted potatoes, carrots and sweet potatoes.",
+          "credit": {
+            "author": "Kgbo",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roasted_potatoes,_carrots_and_sweet_potatoes,_home_cooking_in_Brisbane,_2020.jpg"
+          }
+        },
+        {
+          "name": "Dinner rolls",
+          "text": "Soft, warm bread for mopping up the cheese sauce.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dinner_rolls_-_Massachusetts.jpg/960px-Dinner_rolls_-_Massachusetts.jpg",
+          "imageAlt": "Dinner rolls.",
+          "credit": {
+            "author": "Daderot",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinner_rolls_-_Massachusetts.jpg"
+          }
+        }
       ]
     },
     {
