@@ -4,12 +4,19 @@ export interface ArticleTable {
   rows: string[][];
 }
 
+export interface ArticleSectionItemCredit {
+  author: string;
+  license: string;
+  licenseUrl?: string;
+  sourceUrl: string;
+}
+
 export interface ArticleSectionItem {
   name: string;
   text: string;
   image: string;
   imageAlt: string;
-  photoCredit: string;
+  credit: ArticleSectionItemCredit;
 }
 
 export interface ArticleSection {

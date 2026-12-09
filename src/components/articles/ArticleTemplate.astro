@@ -15,6 +15,7 @@ const others = allArticles.filter((item) => item.slug !== article.slug);
 const rotate = article.slug.length % Math.max(others.length, 1);
 const relatedArticles = [...others.slice(rotate), ...others.slice(0, rotate)].slice(0, 3);
 const articleImageUrl = new URL(article.image, siteUrl).href;
+const itemImages = article.sections.flatMap((section) => section.items ?? []);
 ---
 
 <BaseLayout
@@ -141,7 +142,6 @@ const articleImageUrl = new URL(article.image, siteUrl).href;
                       <div class="p-5">
                         <h3 class="font-display text-xl font-semibold text-[var(--text-primary)]">{item.name}</h3>
                         <p class="mt-2 leading-7 text-[var(--text-secondary)]">{item.text}</p>
-                        <p class="mt-3 text-xs text-[var(--text-muted)]">Photo: {item.photoCredit}</p>
                       </div>
                     </article>
                   ))}
@@ -243,6 +243,28 @@ const articleImageUrl = new URL(article.image, siteUrl).href;
                     <span>
                       <a href={s.href} target="_blank" rel="noopener noreferrer" class="font-medium text-[var(--color-wine)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-2 hover:decoration-[var(--color-wine)]">{s.label}</a>
                       {s.note && <span class="text-[var(--text-muted)]"> — {s.note}</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {itemImages.length > 0 && (
+            <div class="mt-8 rounded-2xl bg-[var(--color-cream)] p-6">
+              <h3 class="mb-3 font-display text-xl font-semibold text-[var(--text-primary)]">Image credits</h3>
+              <ul class="space-y-2 text-[var(--text-secondary)]">
+                {itemImages.map((item) => (
+                  <li class="flex gap-2">
+                    <span class="mt-2 h-2 w-2 flex-none rounded-full bg-[var(--color-gold)]"></span>
+                    <span>
+                      {item.name} — Photo by {item.credit.author},{' '}
+                      {item.credit.licenseUrl ? (
+                        <a href={item.credit.licenseUrl} target="_blank" rel="noopener noreferrer" class="font-medium text-[var(--color-wine)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-2 hover:decoration-[var(--color-wine)]">{item.credit.license}</a>
+                      ) : (
+                        <span>{item.credit.license}</span>
+                      )}
+                      {' '}via{' '}
+                      <a href={item.credit.sourceUrl} target="_blank" rel="noopener noreferrer" class="font-medium text-[var(--color-wine)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-2 hover:decoration-[var(--color-wine)]">Wikimedia Commons</a>
                     </span>
                   </li>
                 ))}
