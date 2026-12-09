@@ -126,6 +126,28 @@ const articleImageUrl = new URL(article.image, siteUrl).href;
                 </ul>
               )}
 
+              {section.items && (
+                <div class="mt-6 grid gap-5 sm:grid-cols-2">
+                  {section.items.map((item) => (
+                    <article class="overflow-hidden rounded-2xl border border-[var(--color-cream-dark)] bg-white shadow-[var(--shadow-soft)]">
+                      <img
+                        src={item.image}
+                        alt={item.imageAlt}
+                        width="960"
+                        height="720"
+                        loading="lazy"
+                        class="h-48 w-full object-cover"
+                      />
+                      <div class="p-5">
+                        <h3 class="font-display text-xl font-semibold text-[var(--text-primary)]">{item.name}</h3>
+                        <p class="mt-2 leading-7 text-[var(--text-secondary)]">{item.text}</p>
+                        <p class="mt-3 text-xs text-[var(--text-muted)]">Photo: {item.photoCredit}</p>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              )}
+
               {section.table && (
                 <figure class="mt-6 overflow-x-auto rounded-2xl border border-[var(--color-cream-dark)] bg-white shadow-[var(--shadow-soft)]">
                   <table class="w-full min-w-[560px] border-collapse text-left text-[var(--text-secondary)]">

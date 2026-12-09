@@ -4,10 +4,19 @@ export interface ArticleTable {
   rows: string[][];
 }
 
+export interface ArticleSectionItem {
+  name: string;
+  text: string;
+  image: string;
+  imageAlt: string;
+  photoCredit: string;
+}
+
 export interface ArticleSection {
   heading: string;
   body: string[];
   bullets?: string[];
+  items?: ArticleSectionItem[];
   callout?: string;
   table?: ArticleTable;
   toolLink?: {
