@@ -860,6 +860,7 @@ import stuffedBellPeppers from './articles/what-to-serve-with-stuffed-bell-peppe
 import primeRib from './articles/what-to-serve-with-prime-rib.json';
 import beefBrisket from './articles/what-to-serve-with-beef-brisket.json';
 import burgers from './articles/what-to-serve-with-burgers.json';
+import crabCakes from './articles/what-to-serve-with-crab-cakes.json';
 
 const pairingGuides: Article[] = [
   roastedPotatoes as unknown as Article,
@@ -871,7 +872,8 @@ const pairingGuides: Article[] = [
   stuffedBellPeppers as unknown as Article,
   primeRib as unknown as Article,
   beefBrisket as unknown as Article,
-  burgers as unknown as Article
+  burgers as unknown as Article,
+  crabCakes as unknown as Article
 ];
 
 export const articles: Article[] = [...coreArticles, ...pairingGuides];
