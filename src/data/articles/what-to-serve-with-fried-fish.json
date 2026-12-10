@@ -4,7 +4,7 @@
   "eyebrow": "Pairing Guide",
   "description": "What to serve with fried fish: classic sides, tartar sauce science, regional takes, and portion amounts — with calculator shortcuts for the full menu.",
   "datePublished": "2026-09-07",
-  "dateModified": "2026-09-07",
+  "dateModified": "2026-12-10",
   "readingTime": "8 min read",
   "category": "Pairing Guides",
   "image": "/images/articles/what-to-serve-with-fried-fish.jpg",
@@ -106,7 +106,8 @@
   ],
   "relatedGuides": [
     { "slug": "what-to-serve-with-roasted-potatoes", "label": "What to Serve with Roasted Potatoes", "teaser": "The classic potato side, twelve ways." },
-    { "slug": "meal-planning-with-macros", "label": "Meal Planning with Macros", "teaser": "Work fish night into a weekly macro plan." }
+    { "slug": "meal-planning-with-macros", "label": "Meal Planning with Macros", "teaser": "Work fish night into a weekly macro plan." },
+    { "slug": "what-to-serve-with-salmon", "label": "What to Serve with Salmon", "teaser": "The other fish main — richer and fattier, and it changes the side math." }
   ],
   "faqs": []
 }

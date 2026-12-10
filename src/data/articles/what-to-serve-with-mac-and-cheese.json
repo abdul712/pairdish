@@ -1,6 +1,6 @@
 {
   "category": "Pairing Guides",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-10",
   "datePublished": "2026-11-09",
   "description": "What to serve with mac and cheese: sides that cut the richness with acid and crunch, and the protein mains that turn a bowl of mac into dinner — with per-person portions.",
   "eyebrow": "Pairing Guide",
@@ -58,6 +58,11 @@
       "label": "What to Serve with Roasted Potatoes",
       "slug": "what-to-serve-with-roasted-potatoes",
       "teaser": "Crisp potatoes that also sit well next to mac."
+    },
+    {
+      "label": "What to Serve with Burgers",
+      "slug": "what-to-serve-with-burgers",
+      "teaser": "The other comfort-food main — the burger plate vs the mac plate."
     }
   ],
   "sections": [

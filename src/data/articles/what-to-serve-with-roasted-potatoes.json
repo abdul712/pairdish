@@ -4,7 +4,7 @@
   "eyebrow": "Pairing Guide",
   "description": "What to serve with roasted potatoes: 12 protein, vegetable, and sauce pairings with portion amounts, plus a pairing table and calculator shortcuts.",
   "datePublished": "2026-09-07",
-  "dateModified": "2026-09-07",
+  "dateModified": "2026-12-10",
   "readingTime": "8 min read",
   "category": "Pairing Guides",
   "image": "/images/articles/what-to-serve-with-roasted-potatoes.jpg",
@@ -126,7 +126,8 @@
   ],
   "relatedGuides": [
     { "slug": "what-to-serve-with-fried-fish", "label": "What to Serve with Fried Fish", "teaser": "Fish and chips, done as a real weeknight dinner." },
-    { "slug": "grocery-budget-meal-planning", "label": "Grocery Budget Meal Planning", "teaser": "Potatoes as a price anchor for a week of meals." }
+    { "slug": "grocery-budget-meal-planning", "label": "Grocery Budget Meal Planning", "teaser": "Potatoes as a price anchor for a week of meals." },
+    { "slug": "what-to-serve-with-pesto-chicken", "label": "What to Serve with Pesto Chicken", "teaser": "The main these potatoes were made for — herb sauce meets crispy edges." }
   ],
   "faqs": []
 }

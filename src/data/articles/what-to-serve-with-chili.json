@@ -1,6 +1,6 @@
 {
   "category": "Pairing Guides",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-10",
   "datePublished": "2026-11-09",
   "description": "What to serve with chili: 20 sides grouped by the four jobs a side dish can do, a toppings bar by chili type, and per-person portions for 4, 8 or 12 guests.",
   "eyebrow": "Pairing Guide",
@@ -59,6 +59,11 @@
       "label": "What to Serve with Fried Fish",
       "slug": "what-to-serve-with-fried-fish",
       "teaser": "The same four-jobs framework, applied to a fried main."
+    },
+    {
+      "label": "What to Serve with Burgers",
+      "slug": "what-to-serve-with-burgers",
+      "teaser": "The other casual crowd main — the same four-jobs thinking on a plate."
     }
   ],
   "sections": [

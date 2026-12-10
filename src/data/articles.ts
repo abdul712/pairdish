@@ -80,7 +80,7 @@ const coreArticles: Article[] = [
     eyebrow: 'Nutrition Basics',
     description: 'Learn how to calculate recipe calories, macros, and per-serving nutrition with cleaner ingredient entries, serving math, and practical accuracy checks.',
     datePublished: '2026-05-26',
-    dateModified: '2026-09-23',
+    dateModified: '2026-12-10',
     readingTime: '11 min read',
     category: 'Recipe Nutrition',
     image: '/images/articles/recipe-nutrition-calculator-guide.webp',
@@ -96,7 +96,8 @@ const coreArticles: Article[] = [
     primaryTool: { href: '/tools/nutrition-calculator', label: 'Open the Recipe Nutrition Calculator' },
     relatedGuides: [
       { slug: 'what-to-serve-with-fried-fish', label: 'What to Serve with Fried Fish', teaser: 'Portion and calorie math for a fish dinner.' },
-      { slug: 'what-to-serve-with-pesto-chicken', label: 'What to Serve with Pesto Chicken', teaser: 'Run a one-pan chicken dinner through the calculator.' }
+      { slug: 'what-to-serve-with-pesto-chicken', label: 'What to Serve with Pesto Chicken', teaser: 'Run a one-pan chicken dinner through the calculator.' },
+      { slug: 'what-to-serve-with-salmon', label: 'What to Serve with Salmon', teaser: 'Run a salmon dinner through the calculator — fats and portions.' }
     ],
     sections: [
       {
@@ -239,7 +240,7 @@ const coreArticles: Article[] = [
     eyebrow: 'Macro Planning',
     description: 'Build a weekly meal plan around protein, carbs, fat, and calories without turning every dinner into spreadsheet work.',
     datePublished: '2026-05-26',
-    dateModified: '2026-09-21',
+    dateModified: '2026-12-10',
     readingTime: '11 min read',
     category: 'Meal Planning',
     image: '/images/articles/meal-planning-with-macros.webp',
@@ -255,7 +256,8 @@ const coreArticles: Article[] = [
     primaryTool: { href: '/tools/macro-calculator', label: 'Open the Macro Calculator' },
     relatedGuides: [
       { slug: 'what-to-serve-with-pesto-chicken', label: 'What to Serve with Pesto Chicken', teaser: 'Protein anchor, starch, and greens in one pan.' },
-      { slug: 'what-to-serve-with-roasted-potatoes', label: 'What to Serve with Roasted Potatoes', teaser: 'Starchy sides that slot into a macro template.' }
+      { slug: 'what-to-serve-with-roasted-potatoes', label: 'What to Serve with Roasted Potatoes', teaser: 'Starchy sides that slot into a macro template.' },
+      { slug: 'high-protein-meal-prep', label: 'High-Protein Meal Prep That Stays Flexible', teaser: 'The prep system behind the macro plan.' }
     ],
     sections: [
       {
@@ -389,7 +391,7 @@ const coreArticles: Article[] = [
     eyebrow: 'Pantry Strategy',
     description: 'Use a pantry-first meal planning system to turn rice, beans, pasta, canned goods, spices, and freezer items into practical weekly meals.',
     datePublished: '2026-05-26',
-    dateModified: '2026-09-21',
+    dateModified: '2026-12-10',
     readingTime: '10 min read',
     category: 'Pantry Planning',
     image: '/images/articles/pantry-meal-planning.webp',
@@ -405,7 +407,8 @@ const coreArticles: Article[] = [
     primaryTool: { href: '/tools/pantry-helper', label: 'Open the Pantry Helper' },
     relatedGuides: [
       { slug: 'what-to-serve-with-roasted-potatoes', label: 'What to Serve with Roasted Potatoes', teaser: 'Potatoes are the ultimate pantry base.' },
-      { slug: 'what-to-serve-with-pesto-chicken', label: 'What to Serve with Pesto Chicken', teaser: 'Jarred pesto turns pantry chicken into dinner.' }
+      { slug: 'what-to-serve-with-pesto-chicken', label: 'What to Serve with Pesto Chicken', teaser: 'Jarred pesto turns pantry chicken into dinner.' },
+      { slug: 'grocery-budget-meal-planning', label: 'Grocery Budget Meal Planning', teaser: 'Plan the shop before you plan the pantry.' }
     ],
     sections: [
       {
@@ -538,7 +541,7 @@ const coreArticles: Article[] = [
     eyebrow: 'Budget Planning',
     description: 'Create a practical grocery budget meal plan using price anchors, pantry staples, flexible recipes, and a focused shopping list.',
     datePublished: '2026-05-26',
-    dateModified: '2026-10-21',
+    dateModified: '2026-12-10',
     readingTime: '10 min read',
     category: 'Grocery Budget',
     image: '/images/articles/grocery-budget-meal-planning.webp',
@@ -554,7 +557,8 @@ const coreArticles: Article[] = [
     primaryTool: { href: '/tools/grocery-list', label: 'Open the Grocery List Generator' },
     relatedGuides: [
       { slug: 'what-to-serve-with-roasted-potatoes', label: 'What to Serve with Roasted Potatoes', teaser: 'Twelve cheap mains and sauces, with per-person portion math.' },
-      { slug: 'what-to-serve-with-fried-fish', label: 'What to Serve with Fried Fish', teaser: 'Budget fish night with sides that keep the plate light.' }
+      { slug: 'what-to-serve-with-fried-fish', label: 'What to Serve with Fried Fish', teaser: 'Budget fish night with sides that keep the plate light.' },
+      { slug: 'pantry-meal-planning', label: 'Pantry Meal Planning', teaser: 'Stretch the budget shop with pantry-first meals.' }
     ],
     sections: [
       {
@@ -698,7 +702,7 @@ const coreArticles: Article[] = [
     eyebrow: 'Protein Prep',
     description: 'Plan high-protein meal prep with flexible components, balanced macros, and repeatable formulas that do not require eating the same container all week.',
     datePublished: '2026-05-26',
-    dateModified: '2026-09-23',
+    dateModified: '2026-12-10',
     readingTime: '11 min read',
     category: 'Meal Prep',
     image: '/images/articles/high-protein-meal-prep.webp',
@@ -714,7 +718,8 @@ const coreArticles: Article[] = [
     primaryTool: { href: '/tools/protein-calculator', label: 'Open the Protein Calculator' },
     relatedGuides: [
       { slug: 'what-to-serve-with-pesto-chicken', label: 'What to Serve with Pesto Chicken', teaser: 'A fast protein anchor you can repeat all week.' },
-      { slug: 'what-to-serve-with-fried-fish', label: 'What to Serve with Fried Fish', teaser: 'Lean protein with sides that fit a prep plan.' }
+      { slug: 'what-to-serve-with-fried-fish', label: 'What to Serve with Fried Fish', teaser: 'Lean protein with sides that fit a prep plan.' },
+      { slug: 'meal-planning-with-macros', label: 'Meal Planning with Macros', teaser: 'Set the macros first, then prep to them.' }
     ],
     sections: [
       {

@@ -1,6 +1,6 @@
 {
   "category": "Pairing Guides",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-10",
   "datePublished": "2026-11-09",
   "description": "What to serve with salmon: sides by cooking method — baked, grilled, pan-seared and teriyaki — with the four-jobs framework, per-person portions, and the 145°F rule.",
   "eyebrow": "Pairing Guide",
@@ -58,6 +58,11 @@
       "label": "What to Serve with Pesto Chicken",
       "slug": "what-to-serve-with-pesto-chicken",
       "teaser": "Another quick-cooking protein with herby sides."
+    },
+    {
+      "label": "What to Serve with Crab Cakes",
+      "slug": "what-to-serve-with-crab-cakes",
+      "teaser": "The other seafood main — delicate cakes need lighter sides than salmon does."
     }
   ],
   "sections": [
